@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 import HUMISHomepage from "@/views/HUMISHomepage.vue";
 import AboutUs from "@/views/AboutUs.vue";
+import ContactUs from "@/views/ContactUs.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -12,9 +13,14 @@ const router = createRouter({
       component: HUMISHomepage,
     },
     {
-      path: '/about',
+      path: '/about-us',
       name: 'about',
       component: AboutUs,
+    },
+    {
+      path: '/contact-us',
+      name: 'contact-us',
+      component: ContactUs,
     }
   ],
 })

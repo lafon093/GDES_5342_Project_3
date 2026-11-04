@@ -1,5 +1,8 @@
 <script setup>
 
+import BottomNav from "@/components/BottomNav.vue";
+import TopNav from "@/components/TopNav.vue";
+import LeftNav from "@/components/LeftNav.vue";
 </script>
 
 <template>
@@ -7,24 +10,15 @@
   <div class="container">
 
     <header>
-      <a href="index.html">
+      <router-link :to=" {name: 'home'}">
         <img src="@/assets/HUMIS%20assests/historyHome.gif" alt="University of Utah History Department logo">
         <img src="@/assets/HUMIS%20assests/histBooks01.jpg" alt="books on a table">
-      </a>
+      </router-link>
     </header>
 
     <section class="middle">
       <div class="left-side">
-        <nav class="left-nav">
-          <a href="about-us.html" class="active">About Us</a>
-          <a href="faculty-staff-listing.html">Faculty &amp; Staff</a>
-          <a href="#">Undergraduate Students</a>
-          <a href="#">Graduate Students</a>
-          <a href="courses-syllabi.html">Courses &amp; Syllabi</a>
-          <a href="#">News &amp; Announcement</a>
-          <a href="friends-alumni.html">Friends &amp; Alumni</a>
-          <a href="contact-us.html">Contact Us</a>
-        </nav>
+        <LeftNav/>
 
         <div class="login-links">
           <img src="@/assets/HUMIS%20assests/login-cis.gif" alt="login cis">
@@ -33,14 +27,8 @@
       </div>
 
       <section class="inner">
-        <nav>
-          <a href="#">Campus Directory</a>
-          <a href="#">Department Calendar</a>
-          <a href="contact-us.html">Contact Us</a>
-          <a href="#">
-            <img src="@/assets/HUMIS%20assests/u_small.gif" alt="U Logo">
-          </a>
-        </nav>
+
+        <TopNav/>
 
         <nav class="drop-down-menu">
           Navigate to:
@@ -63,11 +51,8 @@
           <slot></slot>
         </main>
 
-        <nav class="bottom">
-          <a href="#">Disclaimer</a>
-          <a href="#">Text Only</a>
-          <a href="#">Webmaster</a>
-        </nav>
+        <BottomNav/>
+
       </section>
     </section>
 

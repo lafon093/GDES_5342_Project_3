@@ -1,5 +1,8 @@
 <script setup>
 
+import BottomNav from "@/components/BottomNav.vue";
+import TopNav from "@/components/TopNav.vue";
+import LeftNav from "@/components/LeftNav.vue";
 </script>
 
 <template>
@@ -11,14 +14,8 @@
     </header>
 
     <section class="middle">
-      <nav>
-        <a href="#">Campus Directory</a>
-        <a href="#">Department Calendar</a>
-        <a href="contact-us.html">Contact Us</a>
-        <a href="#">
-          <img src="@/assets/HUMIS%20assests/u_small.gif" alt="U Logo">
-        </a>
-      </nav>
+
+      <TopNav/>
 
       <nav class="drop-down-menu">
         <label for="cars">
@@ -37,16 +34,7 @@
 
       <div class="green-box">
         <aside class="left-side">
-          <nav class="left-nav">
-            <a href="about-us.html">About Us</a>
-            <a href="faculty-staff-listing.html">Faculty &amp; Staff</a>
-            <a href="#">Undergraduate Students</a>
-            <a href="#">Graduate Students</a>
-            <a href="courses-syllabi.html">Courses &amp; Syllabi</a>
-            <a href="#">News &amp; Announcement</a>
-            <a href="friends-alumni.html">Friends &amp; Alumni</a>
-            <a href="contact-us.html">Contact Us</a>
-          </nav>
+          <LeftNav/>
         </aside>
 
         <main>
@@ -80,15 +68,11 @@
           </p>
         </main>
 
-        <div style="clear: both;">
-        </div>
+        <div style="clear: both;"></div>
       </div>
 
-      <nav class="bottom">
-        <a href="#">Disclaimer</a>
-        <a href="#">Text Only</a>
-        <a href="#">Webmaster</a>
-      </nav>
+      <BottomNav/>
+
     </section>
 
     <footer>
@@ -118,44 +102,6 @@ div.container {
     background-image: url('@/assets/HUMIS assests/uofu_medallion_rt.gif');
     background-repeat: no-repeat;
     background-position: bottom right;
-
-    > nav {
-      text-align: center;
-      font-size: 10px;
-      text-transform: uppercase;
-
-      a {
-        color: black;
-        border-right: 1px solid black;
-        padding-right: 5px;
-        margin-right: 5px;
-        text-decoration: none;
-
-        &:hover {
-          text-decoration: underline;
-        }
-
-        img {
-          vertical-align: middle;
-        }
-
-        &:last-of-type {
-          border-right: none;
-        }
-      }
-
-      &.drop-down-menu {
-        margin-top: 5px;
-
-        select {
-          width: 100%;
-        }
-      }
-
-      &.bottom {
-        text-transform: lowercase;
-      }
-    }
 
     div.green-box {
       min-height: 400px;
