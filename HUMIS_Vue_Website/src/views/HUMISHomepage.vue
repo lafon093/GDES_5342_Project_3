@@ -166,23 +166,6 @@ div.container {
             width: 30%;
           }
 
-          nav {
-            padding: 0 20px;
-            a {
-              display: block;
-              color: #303137;
-              font-size: 10px;
-              padding: 10px 0 10px 15px;
-              text-transform: uppercase;
-              text-decoration: none;
-              border-bottom: 2px solid var(--EDGreen);
-
-              &:hover {
-                background-color: var(--EDGreen);
-                color: white;
-              }
-            }
-          }
         }
 
         main {

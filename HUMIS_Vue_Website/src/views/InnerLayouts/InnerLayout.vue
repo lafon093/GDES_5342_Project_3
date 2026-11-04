@@ -288,24 +288,6 @@ div.container {
         nav.left-nav {
           margin: 20px 20px 0;
 
-          a {
-            display: block;
-            color: #303137;
-            font-size: 10px;
-            padding: 10px 0 10px 15px;
-            text-transform: uppercase;
-            text-decoration: none;
-            border-bottom: 1px solid var(--EDGreen);
-
-            &:hover {
-              background-color: var(--EDGreen);
-              color: white;
-            }
-
-            &.active {
-              font-weight: bold;
-            }
-          }
         }
 
         div.login-links {
