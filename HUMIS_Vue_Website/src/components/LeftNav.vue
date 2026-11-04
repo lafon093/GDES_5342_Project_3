@@ -4,14 +4,20 @@
 
 <template>
   <nav class="left-nav">
-    <a href="about-us.html">About Us</a>
+    <router-link :to="{name: 'about'}">
+      About Us
+    </router-link>
+
     <a href="faculty-staff-listing.html">Faculty &amp; Staff</a>
     <a href="#">Undergraduate Students</a>
     <a href="#">Graduate Students</a>
     <a href="courses-syllabi.html">Courses &amp; Syllabi</a>
     <a href="#">News &amp; Announcement</a>
     <a href="friends-alumni.html">Friends &amp; Alumni</a>
-    <a href="contact-us.html">Contact Us</a>
+
+    <router-link :to="{name:'contact-us'}">
+    Contact Us
+    </router-link>
   </nav>
 </template>
 
