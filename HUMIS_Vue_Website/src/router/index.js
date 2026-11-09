@@ -16,11 +16,17 @@ const router = createRouter({
       path: '/about-us',
       name: 'about',
       component: AboutUs,
+      meta:{
+        prettyName: 'About Us',
+      }
     },
     {
       path: '/contact-us',
       name: 'contact-us',
       component: ContactUs,
+      meta:{
+        prettyName: 'Contact Us',
+      }
     }
   ],
 })

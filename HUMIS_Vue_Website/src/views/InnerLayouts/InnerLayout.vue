@@ -18,6 +18,7 @@ import LeftNav from "@/components/LeftNav.vue";
 
     <section class="middle">
       <div class="left-side">
+
         <LeftNav/>
 
         <div class="login-links">
