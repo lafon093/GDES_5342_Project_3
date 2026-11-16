@@ -1,0 +1,43 @@
+<script setup>
+const props = defineProps({
+  data: {
+    type: Object,
+    required: true,
+  }
+})
+</script>
+
+<template>
+
+  <p class="faculty-contact-card">
+    <span class="name">{{ props.data.fName }} {{ props.data.lName }} </span>
+    <span class =title>{{ props.data.title }}</span>
+    <span class ="address>"{{props.data.address}}</span>
+
+    <a :href="'tel:' + props.data.phoneNumber" v-text="props.data.phoneNumber"/>
+
+    <a :href="'mailto:' + props.data.email" v-text="props.data.email"/>
+  </p>
+
+</template>
+
+<style scoped>
+p.faculty-contact-card {
+  span{
+    display:block;
+
+    &.name{
+      font-weight: bold;
+    }
+  }
+
+  a{
+    color:black;
+    text-decoration: none;
+
+    &:hover{
+      text-decoration: underline;
+    }
+  }
+}
+</style>

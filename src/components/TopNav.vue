@@ -10,7 +10,7 @@
       Contact Us
     </router-link>
     <a href="#">
-      <img src="@/assets/HUMIS%20assests/u_small.gif" alt="U Logo">
+      <img src="../assets/HUMIS%20assests/u_small.gif" alt="U Logo">
     </a>
   </nav>
 </template>

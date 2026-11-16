@@ -11,8 +11,8 @@ import LeftNav from "@/components/LeftNav.vue";
 
     <header>
       <router-link :to=" {name: 'home'}">
-        <img src="@/assets/HUMIS%20assests/historyHome.gif" alt="University of Utah History Department logo">
-        <img src="@/assets/HUMIS%20assests/histBooks01.jpg" alt="books on a table">
+        <img src="../../assets/HUMIS%20assests/historyHome.gif" alt="University of Utah History Department logo">
+        <img src="../../assets/HUMIS%20assests/histBooks01.jpg" alt="books on a table">
       </router-link>
     </header>
 
@@ -22,8 +22,8 @@ import LeftNav from "@/components/LeftNav.vue";
         <LeftNav/>
 
         <div class="login-links">
-          <img src="@/assets/HUMIS%20assests/login-cis.gif" alt="login cis">
-          <img src="@/assets/HUMIS%20assests/login-humis.gif" alt="login humis">
+          <img src="../../assets/HUMIS%20assests/login-cis.gif" alt="login cis">
+          <img src="../../assets/HUMIS%20assests/login-humis.gif" alt="login humis">
         </div>
       </div>
 

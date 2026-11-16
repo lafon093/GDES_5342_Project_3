@@ -9,8 +9,8 @@ import LeftNav from "@/components/LeftNav.vue";
   <div class="container">
 
     <header>
-      <img src="@/assets/HUMIS%20assests/historyHome.gif" alt="University of Utah History Department logo">
-      <img src="@/assets/HUMIS%20assests/histHomepic.jpg" alt="shelf of books">
+      <img src="../assets/HUMIS%20assests/historyHome.gif" alt="University of Utah History Department logo">
+      <img src="../assets/HUMIS%20assests/histHomepic.jpg" alt="shelf of books">
     </header>
 
     <section class="middle">
@@ -38,7 +38,7 @@ import LeftNav from "@/components/LeftNav.vue";
         </aside>
 
         <main>
-          <img src="@/assets/HUMIS%20assests/women_w_pottery.jpg" alt="women w pottery">
+          <img src="../assets/HUMIS%20assests/women_w_pottery.jpg" alt="women w pottery">
 
           <p>
             <span>The History of Women & Gender in Mexico:</span> Lorem ipsum dolor sit amet, consectetur adipiscing elit.
