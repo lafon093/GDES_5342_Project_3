@@ -14,9 +14,9 @@ const props = defineProps({
     <span class ="title">{{ props.data.title }}</span>
     <span class ="address">{{props.data.address}}</span>
 
-    <a :href="'tel:' + props.data.phoneNumber" v-text="props.data.phoneNumber"/>
+    <span><a :href="'tel:' + props.data.phoneNumber" v-text="props.data.phoneNumber"/></span>
 
-    <a :href="'mailto:' + props.data.email" v-text="props.data.email"/>
+    <span><a :href="'mailto:' + props.data.email" v-text="props.data.email"/></span>
   </p>
 
 </template>

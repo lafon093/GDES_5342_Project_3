@@ -49,15 +49,14 @@ section.two-column-layout {
     border: 1px dashed blue;
 
     &.left-side {
-      width:35%;
+      width:40%;
       display:flex;
       flex-direction: column;
       justify-content: space-between;
-
     }
 
     &.right-side{
-      width:65%;
+      width:60%;
     }
 
   }
