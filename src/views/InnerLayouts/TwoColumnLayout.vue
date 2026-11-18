@@ -46,16 +46,18 @@ section.two-column-layout {
 
   section{
     display:flex;
+    border: 1px dashed blue;
 
     &.left-side {
-      width:25%;
+      width:35%;
       display:flex;
       flex-direction: column;
       justify-content: space-between;
+
     }
 
     &.right-side{
-      width:75%;
+      width:65%;
     }
 
   }

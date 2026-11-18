@@ -3,7 +3,8 @@ import {createRouter, createWebHistory} from 'vue-router'
 import HUMISHomepage from "@/views/HUMISHomepage.vue";
 import AboutUs from "@/views/AboutUs.vue";
 import ContactUs from "@/views/ContactUs.vue";
-import FacultyAndStaff from "@/views/FacultyAndStaff.vue";
+import FacultyAndStaffLandingPage from "@/views/Faculty-And-Staff/FacultyAndStaffLandingPage.vue";
+import FacultyListing from "@/views/Faculty-And-Staff/FacultyListing.vue";
 
 const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
@@ -12,7 +13,9 @@ const router = createRouter({
             path: '/',
             name: 'home',
             component: HUMISHomepage,
-            hideMe: true,
+            meta: {
+                hideMe: true,
+            },
         },
         {
             path: '/about-us',
@@ -35,7 +38,15 @@ const router = createRouter({
         {
             path: '/faculty-and-staff',
             name: 'faculty-and-staff',
-            component: FacultyAndStaff,
+            component: FacultyAndStaffLandingPage,
+
+            children: [
+                {
+                    path: 'faculty-listing',
+                    name: 'faculty-listing',
+                    component: FacultyListing,
+                }
+            ],
             meta: {
                 prettyName: 'Faculty and Staff',
                 hideMe: false,

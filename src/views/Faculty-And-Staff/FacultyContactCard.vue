@@ -11,8 +11,8 @@ const props = defineProps({
 
   <p class="faculty-contact-card">
     <span class="name">{{ props.data.fName }} {{ props.data.lName }} </span>
-    <span class =title>{{ props.data.title }}</span>
-    <span class ="address>"{{props.data.address}}</span>
+    <span class ="title">{{ props.data.title }}</span>
+    <span class ="address">{{props.data.address}}</span>
 
     <a :href="'tel:' + props.data.phoneNumber" v-text="props.data.phoneNumber"/>
 
@@ -23,6 +23,8 @@ const props = defineProps({
 
 <style scoped>
 p.faculty-contact-card {
+  font-size: 0.75rem;
+
   span{
     display:block;
 

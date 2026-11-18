@@ -7,12 +7,11 @@ const myRouter = useRouter()
 <template>
   <nav class="left-nav">
     <router-link v-for="(route, index) in myRouter.options.routes
-    .filter(route => route.meta.hideMe !== true)"
+    .filter(route => route.meta?.hideMe !== true)"
                  :key="index"
-                 v-text="route.meta.prettyName"
+                 v-text="route.meta?.prettyName"
                  :to="{name: route.name}"
     />
-
 
   </nav>
 </template>

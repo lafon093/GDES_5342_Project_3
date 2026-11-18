@@ -1,5 +1,5 @@
 <script setup>
-import FacultyContactCard from "@/components/FacultyContactCard.vue";
+import FacultyContactCard from "@/views/Faculty-And-Staff/FacultyContactCard.vue";
 
 const ericH = { /* JavaScript Object */
   fName: "Eric",
@@ -42,12 +42,7 @@ const faculty = [ericH, aBiesigner,rHorn, lAdams]
 
 <template>
 
-  <faculty-contact-card :data="ericH"/>
-  <faculty-contact-card :data="aBiesigner"/>
-  <faculty-contact-card :data="rHorn"/>
-  <faculty-contact-card :data="lAdams"/>
-
-
+<faculty-contact-card v-for="somebody in faculty" :data ="somebody"/>
 
 </template>
 

@@ -2,17 +2,17 @@
 
 import InnerLayout from "@/views/InnerLayouts/InnerLayout.vue";
 import TwoColumnLayout from "@/views/InnerLayouts/TwoColumnLayout.vue";
-import FacultyHeads from "@/components/FacultyHeads.vue";
+import FacultyHeads from "@/views/Faculty-And-Staff/FacultyHeads.vue";
+import FacultyListingNav from "@/views/Faculty-And-Staff/FacultyListingNav.vue";
 </script>
 
 <template>
   <inner-layout>
-    Faculty & Staff
 
     <two-column-layout>
 
       <template #left-top>
-        Faculty and Staff content for the top of the left column
+        <faculty-listing-nav/>
       </template>
 
       <template #left-bottom>
@@ -21,6 +21,7 @@ import FacultyHeads from "@/components/FacultyHeads.vue";
 
       <template #right-side>
         Content for Basso
+        <router-view/>
       </template>
 
     </two-column-layout>
