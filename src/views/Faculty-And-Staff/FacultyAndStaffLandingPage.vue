@@ -20,7 +20,6 @@ import FacultyListingNav from "@/views/Faculty-And-Staff/FacultyListingNav.vue";
       </template>
 
       <template #right-side>
-        Content for Basso
         <router-view/>
       </template>
 

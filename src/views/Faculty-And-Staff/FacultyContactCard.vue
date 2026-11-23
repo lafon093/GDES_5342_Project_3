@@ -10,7 +10,7 @@ const props = defineProps({
 <template>
 
   <p class="faculty-contact-card">
-    <span class="name">{{ props.data.fName }} {{ props.data.lName }} </span>
+    <span class="name">{{ props.data.first_name }} {{ props.data.last_name }} </span>
     <span class ="title">{{ props.data.title }}</span>
     <span class ="address">{{props.data.address}}</span>
 

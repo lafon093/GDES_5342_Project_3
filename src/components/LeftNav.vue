@@ -32,6 +32,11 @@ nav {
       background-color: var(--EDGreen);
       color: white;
     }
+
+    &.router-link-active{
+      font-weight:bold;
+      font-size:12px;
+    }
   }
 }
 </style>
