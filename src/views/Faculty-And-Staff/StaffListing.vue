@@ -4,7 +4,7 @@ import FacultyContactCard from "@/views/Faculty-And-Staff/FacultyContactCard.vue
 </script>
 
 <template>
-  <section class="staf-listing">
+  <section class="staff-listing">
   <h5>Staff Listing</h5>
 
     <faculty-contact-card v-for="somebody in FacultyAndStaff
