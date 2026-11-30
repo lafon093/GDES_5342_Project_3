@@ -1,6 +1,7 @@
 <script setup>
 import FacultyAndStaff from "@/Data/FacultyAndStaff.js";
 import FacultyContactCard from "@/views/Faculty-And-Staff/FacultyContactCard.vue";
+import {ref} from "vue";
 
 const props = defineProps({
   type: {
@@ -13,7 +14,6 @@ const name = ref('')
 </script>
 
 <template>
-  <h5>{{props.type}} listing</h5>
 
   <p>Value of the name variable:{{name}}</p>
 
@@ -34,5 +34,6 @@ const name = ref('')
 </template>
 
 <style scoped>
+
 
 </style>
