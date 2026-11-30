@@ -1,17 +1,15 @@
 <script setup>
-import FacultyAndStaff from "@/Data/FacultyAndStaff.js";
-import FacultyContactCard from "@/views/Faculty-And-Staff/FacultyContactCard.vue";
+import PersonTypeList from "@/views/Faculty-And-Staff/PersonTypeList.vue";
 </script>
 
 <template>
-  <section class="staff-listing">
   <h5>Staff Listing</h5>
 
-    <faculty-contact-card v-for="somebody in FacultyAndStaff
-    .filter(item => item.type === 'staff')" :data ="somebody"/>
+    <person-type-list type="staff"/>
 
-  </section>
-</template>/
+    <person-type-list type="staff"/>
+
+</template>
 
 <style scoped>
   h5{
