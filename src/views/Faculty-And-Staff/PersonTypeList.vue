@@ -13,9 +13,9 @@ const name = ref('')
 </script>
 
 <template>
-  <h5>{{ props.type }} listing</h5>
+  <h5>{{props.type}} listing</h5>
 
-  <p>Value of the name variable: {{name}}</p>
+  <p>Value of the name variable:{{name}}</p>
 
   <label>
     Search by name:

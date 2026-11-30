@@ -5,7 +5,10 @@ const router = useRouter();
 </script>
 
 <template>
-<h1>Faculty Member Details</h1>
+
+  <h1>Details for a faculty member:</h1>
+
+  <h3>This is the parameter from my route: {{ route.params.facultyId }}</h3>
 
 </template>
 

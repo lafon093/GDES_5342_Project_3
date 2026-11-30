@@ -63,7 +63,7 @@ const router = createRouter({
                 },
 
                 {
-                    path: 'faculty-details/ :facultyid',
+                    path: 'faculty-details/:facultyId',
                     name: 'faculty-details',
                     component: FacultyDetails,
                 }
