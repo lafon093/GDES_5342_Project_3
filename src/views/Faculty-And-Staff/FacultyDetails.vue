@@ -6,7 +6,6 @@ import NewFacultyData from "@/Data/NewFacultyData.js";
 const route = useRoute()
 const data = ref(null)
 const facultyMember = NewFacultyData.find(person => person.id == route.params.facultyId)
-
 const loadFaculty = async (id) => {
   data.value = NewFacultyData.find(faculty => faculty.id === Number(id)) ?? null
 }
