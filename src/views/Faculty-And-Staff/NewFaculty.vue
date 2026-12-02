@@ -17,7 +17,6 @@
 
 <style scoped>
 section.new-faculty {
-
   h5 {
     color: red;
     margin-top: 0;

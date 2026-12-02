@@ -6,7 +6,7 @@ export default [{
     "email": "kapplegate0@naver.com",
     "phone_number": "526-380-7884",
     "address": "664 Kinsman Street",
-    "type": "staff"
+    "type": "staff",
 }, {
     "id": 2,
     "first_name": "Christine",
@@ -15,7 +15,7 @@ export default [{
     "email": "cstrike1@mail.ru",
     "phone_number": "914-924-4691",
     "address": "97117 Katie Place",
-    "type": "staff"
+    "type": "staff",
 }, {
     "id": 3,
     "first_name": "Bernadina",
@@ -24,7 +24,7 @@ export default [{
     "email": "bputt2@tripadvisor.com",
     "phone_number": "286-270-1196",
     "address": "62 American Ash Terrace",
-    "type": "staff"
+    "type": "staff",
 }, {
     "id": 4,
     "first_name": "Chrissie",
