@@ -1,11 +1,23 @@
 <script setup>
+import {ref, watch} from "vue";
 import {useRoute} from "vue-router";
-
-const route = useRoute()
-
 import NewFacultyData from "@/Data/NewFacultyData.js";
 
+const route = useRoute()
+const data = ref(null)
 const facultyMember = NewFacultyData.find(person => person.id == route.params.facultyId)
+
+const loadFaculty = async (id) => {
+  data.value = NewFacultyData.find(faculty => faculty.id === Number(id)) ?? null
+}
+
+console.log(data.value)
+
+watch(
+    () => route.params.facultyId,
+    (id) => loadFaculty(id),
+    { immediate: true },
+)
 </script>
 
 <template>
