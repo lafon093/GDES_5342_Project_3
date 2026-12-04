@@ -18,7 +18,7 @@
       <div class="bottom">
 
         <slot name="left-bottom">
-          bottom of left side
+
         </slot>
 
       </div>
@@ -57,6 +57,8 @@ section.two-column-layout {
 
     &.right-side{
       width:60%;
+      display:flex;
+      flex-direction: column;
     }
 
   }

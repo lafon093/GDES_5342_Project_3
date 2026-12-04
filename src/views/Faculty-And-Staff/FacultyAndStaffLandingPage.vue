@@ -1,5 +1,4 @@
 <script setup>
-
 import InnerLayout from "@/views/InnerLayouts/InnerLayout.vue";
 import TwoColumnLayout from "@/views/InnerLayouts/TwoColumnLayout.vue";
 import FacultyHeads from "@/views/Faculty-And-Staff/FacultyHeads.vue";
