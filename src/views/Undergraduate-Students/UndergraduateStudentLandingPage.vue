@@ -15,10 +15,13 @@ const isOnUndergradStudentRoute = computed(() => {
 
 <template>
   <inner-layout>
-    <h1>Undergraduate Students</h1>
+    <h1 v-if="$route.name === 'undergraduate-students'" >Undergraduate Students</h1>
 
     <two-column-layout>
       <template #left-top>
+
+        <h3 v-if="$route.name === 'advising'">Undergraduate students</h3>
+
         <UndergraduateStudentNav/>
       </template>
 
@@ -58,7 +61,7 @@ const isOnUndergradStudentRoute = computed(() => {
 <style scoped>
 
 
-h1,h6{
+h1,h3,h6{
   color: red;
   text-transform: uppercase;
 }
