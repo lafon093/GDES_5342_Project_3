@@ -13,7 +13,7 @@
     registration and during the semester in which they apply
     for graduation. Upon declaration, the Academic Advisor
     will give the student a list of faculty in the student’s main
-    field of interest. Students are welcoe to contact any one of
+    field of interest. Students are welcome to contact any one of
     those faculty members as mentors regarding the discipline
     of history and continuing education</p>
 

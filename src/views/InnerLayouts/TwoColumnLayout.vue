@@ -3,12 +3,10 @@
 </script>
 
 <template>
-
   <section class="two-column-layout">
-
     <section class="left-side">
-      <div class="top">
 
+      <div class="top">
         <slot name="left-top">
           top of left side
         </slot>
@@ -46,13 +44,13 @@ section.two-column-layout {
 
   section{
     display:flex;
-    border: 1px dashed blue;
 
     &.left-side {
       width:40%;
       display:flex;
       flex-direction: column;
       justify-content: space-between;
+      border-right: 1px dashed grey;
     }
 
     &.right-side{

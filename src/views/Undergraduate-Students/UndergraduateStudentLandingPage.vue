@@ -15,17 +15,14 @@ const isOnUndergradStudentRoute = computed(() => {
 
 <template>
   <inner-layout>
-
     <h1>Undergraduate Students</h1>
 
     <two-column-layout>
-
       <template #left-top>
         <UndergraduateStudentNav/>
       </template>
 
       <template #left-bottom>
-
       </template>
 
       <template #right-side>
